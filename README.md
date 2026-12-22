@@ -30,10 +30,6 @@ Simülasyon ortamından elde edilen kamera görüntüleri
 üzerinde görüntü işleme ve nesne algılama çalışmaları
 gerçekleştirilmiştir.
 
-<p align="center">
-  <img src="assets/vehicle-camera.webp" width="48%" />
-  <img src="assets/lane-detection.webp" width="48%" />
-</p>
 
 ## Proje Kapsamı
 
